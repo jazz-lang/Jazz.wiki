@@ -23,7 +23,7 @@ A typical frontend for GCC with GCCJIT:
 ## Easy to use
  When with LLVM you compiling to IR with GCCJIT you compile to "high-level" language that was very close to C.
 ## Easy to generate executable binaries and link with libraries
- GCCJIT provides the functionality to emit object/assembly/binary without any problems. This code I use in Jazz compiler to emit executable binary:
+ GCCJIT provides the functionality to emit object/assembly/binary files without any problems. This code I use in Jazz compiler to emit executable binary:
 ```rust
             self.ctx.add_driver_option("-lc"); // link libc
             self.ctx.add_driver_option("-lm"); // link libm
